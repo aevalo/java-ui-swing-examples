@@ -11,6 +11,9 @@
   <packaging>pom</packaging>
   <modules>
     <module>BorderDemo</module>
+    <module>ButtonDemo</module>
+    <module>ButtonHtmlDemo</module>
+    <module>distribution</module>
   </modules>
   <name>examples</name>
   <url>https://docs.oracle.com/javase/tutorial/uiswing/examples/components/index.html</url>
@@ -79,6 +82,15 @@
         <plugin>
           <artifactId>maven-project-info-reports-plugin</artifactId>
           <version>3.6.1</version>
+        </plugin>
+        <plugin>
+          <artifactId>maven-assembly-plugin</artifactId>
+          <version>3.8.0</version>
+          <configuration>
+            <descriptors>
+              <descriptor>src/assembly/bin.xml</descriptor>
+            </descriptors>
+          </configuration>
         </plugin>
       </plugins>
     </pluginManagement>
